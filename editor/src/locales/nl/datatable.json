@@ -1,0 +1,8 @@
+{
+  "columnInput": "Kolominvoercel",
+  "columnInputLabel": "Kolominvoercel:",
+  "invalidRef": "Invoercelreferentie is niet geldig",
+  "rowInput": "Rijinvoercel",
+  "rowInputLabel": "Rijinvoercel:",
+  "title": "Gegevenstabel"
+}

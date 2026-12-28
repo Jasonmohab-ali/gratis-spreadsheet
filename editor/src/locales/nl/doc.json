@@ -1,0 +1,19 @@
+{
+  "copyFailed": "Kon een kopie niet opslaan",
+  "draftGone": "Die niet-opgeslagen spreadsheet is niet meer beschikbaar",
+  "draftUnreadable": "Kon het niet opgeslagen spreadsheet niet lezen",
+  "enterName": "Geef een naam",
+  "nameTaken": "Een bestand met die naam bestaat al",
+  "ownerRenames": "Deze gedeelde werkmap is de eigenaar zijn bestand: alleen de eigenaar kan het hernoemen",
+  "renameFailed": "Kon het bestand niet hernoemen",
+  "restoreChanged": "De spreadsheet is gewijzigd tijdens het voorbereiden om te herstellen. Uw bewerkingen zijn intact; probeer het opnieuw te herstellen.",
+  "saveFailed": "Kon niet opslaan",
+  "sharedFile": "This spreadsheet is shared for editing together, and the shared workbook could not be reached: it writes this file, and would write over changes saved here. Open the spreadsheet again once connected, or use File > Save a copy to keep your changes",
+  "signInToSave": "Aanmelden bij dit apparaat om deze spreadsheet op te slaan",
+  "status.changedElsewhere": "Dit bestand is elders gewijzigd",
+  "status.movedOrDeleted": "Dit bestand is verplaatst of verwijderd",
+  "status.notChecked": "Dit bestand kon niet worden gecontroleerd op elders aangebrachte wijzigingen",
+  "untitled": "Naamloos rekenblad",
+  "viewOnly": "You can view this spreadsheet, but not change it. Use File > Save a copy to keep your changes",
+  "waitingToSend": "Uw wijzigingen wachten om verzonden te worden. Ze worden op dit apparaat bewaard totdat de verbinding terugkeert."
+}

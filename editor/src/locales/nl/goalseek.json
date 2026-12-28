@@ -1,0 +1,14 @@
+{
+  "byChangingCell": "Door van cel te veranderen",
+  "done": "{cell} ingesteld op {value}; {target} is nu {result}",
+  "errors.noChangingCell": "Voer de cel in om te veranderen, zoals B2",
+  "errors.noSetCell": "Voer de in te stellen cel in, zoals C12",
+  "errors.noValue": "Voer de te bereiken waarde in",
+  "example": "e.g. B2",
+  "intro": "Vindt de invoer die een formule een waarde laat bereiken. Eén ongedaan gemaakte stap.",
+  "seek": "Zoeken",
+  "setCell": "Cel instellen",
+  "title": "Doelzoeker",
+  "toValue": "Waarde",
+  "wantedResult": "Gezocht resultaat"
+}

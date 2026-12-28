@@ -1,0 +1,22 @@
+{
+  "applyEdit": "Bewerken toepassen",
+  "applyEditTitle": "Bewerken toepassen en selectie behouden",
+  "cancelEdit": "Bewerken annuleren",
+  "cancelEditTitle": "Bewerken annuleren (Esc)",
+  "cellReference": "Celverwijzing",
+  "collapse": "De formulebalk invouwen",
+  "expand": "Formulebalk uitvouwen",
+  "formulaBar": "Formulebalk",
+  "formulaOrValue": "Formule of waarde",
+  "goToCell": "Ga naar cel of bereik",
+  "insertFunction": "Functie toevoegen",
+  "linkedPicture": "Gekoppelde afbeelding",
+  "manageNamedRanges": "Beheren benoemde bereiken...",
+  "nameDefined": "Benoemd bereik {name} gedefinieerd",
+  "namedRanges": "Benoemd bereik",
+  "noNamedRanges": "Nog geen benoemd bereik. Typ een naam in het vak om de selectie te noemen.",
+  "notFound": "{name} kon niet gevonden worden",
+  "pendingEdit": "In afwachting van bewerking",
+  "selectOneRange": "Selecteer één bereik om het naam te geven",
+  "tables": "Tabellen"
+}

@@ -1,0 +1,14 @@
+{
+  "add": "Voeg toe...",
+  "addTitle": "Beeld toevoegen",
+  "detail": "{keeps, select, both {Inclusief▁afdrukinstellingen en▁verborgen▁rijen,▁kolommen en filters.} print {Inclusief▁afdrukinstellingen.} hidden {Inclusief▁verborgen▁rijen,▁kolommen en filters.} other {▁Bevat▁alleen de▁weergave van▁elk▁blad.}}",
+  "detailOnSheet": "Opent op {sheet}. {keeps, select, both {Inclusief▁afdrukinstellingen en▁verborgen▁rijen,▁kolommen en filters.} print {Inclusief▁afdrukinstellingen.} hidden {Inclusief▁verborgen▁rijen,▁kolommen en filters.} other {▁Bevat▁alleen de▁weergave van▁elk▁blad.}}",
+  "empty": "Nog geen weergaven. Kies Toevoegen om het werkboek te behouden dat de weergave onder een naam bevat.",
+  "include": "In het overzicht opnemen",
+  "includeHidden": "Verborgen rijen en kolommen, en filters",
+  "includePrint": "Pagina-instellingen en afdrukinstellingen",
+  "keeps": "Elke weergave houdt elk blad inzoomen, selectie, scroll positie, bevroren ruiten en weergave.",
+  "replaceExisting": "“{name}Kies OK▁opnieuw om▁het te▁vervangen door▁het▁werkboek▁zoals▁het nu is.",
+  "title": "Aangepaste weergave",
+  "views": "Beelden"
+}

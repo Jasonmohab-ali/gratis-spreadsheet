@@ -1,0 +1,14 @@
+{
+  "shape.chevron": "Chevron",
+  "shape.diamond": "Diamant",
+  "shape.downArrow": "Pijl omlaag",
+  "shape.ellipse": "Oval",
+  "shape.hexagon": "Hexagon",
+  "shape.homePlate": "Pijl van het Pentagon",
+  "shape.octagon": "Octagon",
+  "shape.rect": "Rechthoek",
+  "shape.rightArrow": "Pijl rechts",
+  "shape.roundRect": "Afgeronde rechthoek",
+  "shape.trapezoid": "Trapezoïde",
+  "shape.triangle": "Driehoek"
+}

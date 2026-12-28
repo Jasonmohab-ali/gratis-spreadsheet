@@ -1,0 +1,20 @@
+{
+  "all": "Alles",
+  "argumentRequired": "{name} is vereist",
+  "argumentsTitle": "Functieargumenten",
+  "calculatedWhenEntered": "(berekend▁bij▁invoer)",
+  "categoryField": "Of selecteer een categorie:",
+  "categoryLabel": "Of kies een categorie",
+  "formulaResult": "Formuleresultaat = {result}",
+  "go": "Ga.",
+  "invalid": "Ongeldig",
+  "mostRecentlyUsed": "Meest recent gebruikt",
+  "noDescription": "Voor deze functie is geen beschrijving beschikbaar.",
+  "noMatches": "Geen functies overeenkomen. Probeer andere woorden of een andere categorie.",
+  "searchField": "Zoek naar een functie:",
+  "searchLabel": "Zoek naar een functie",
+  "searchPlaceholder": "Typ een korte beschrijving van wat u wilt doen",
+  "selectField": "Selecteer een functie:",
+  "selectLabel": "Selecteer een functie",
+  "title": "Functie invoegen"
+}

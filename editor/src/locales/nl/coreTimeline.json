@@ -1,0 +1,16 @@
+{
+  "allPeriods": "Alle periodes",
+  "errors.noDateField": "Kies▁een▁datumveld van de PivotTable.",
+  "errors.notWorksheet": "De PivotTable▁staat▁niet op▁een▁werkblad.",
+  "errors.protected": "Bescherm het vel om een tijdlijn in te voegen.",
+  "errors.sourceGone": "▁Het PivotTable- of▁datumveld van▁deze▁tijdlijnfilters is er▁niet▁meer.",
+  "level.days": "DAGEN",
+  "level.months": "▁MAANDEN",
+  "level.quarters": "KWARTIEREN",
+  "level.years": "▁JAAR",
+  "quarter": "Q{q} {year}",
+  "quarterRange": "Q{from} - Q{to} {year}",
+  "quarterTile": "Q{q}",
+  "range": "{from} - {to}",
+  "rangeInYear": "{from} - {to} {year}"
+}

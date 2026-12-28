@@ -1,0 +1,8 @@
+.{
+    .name = .next,
+    .fingerprint = 0x42f103c5a707070,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.16.0",
+    .dependencies = .{},
+    .paths = .{ "build.zig", "build.zig.zon", "src", "editor", "frontend", "app.zon", "README.md", "linux.sh", "linux-downloads.patch", "NOTICE.md", "LICENSE", "LICENSE-NATIVE" },
+}

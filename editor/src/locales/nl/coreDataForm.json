@@ -1,0 +1,7 @@
+{
+  "column": "Kolom {col}",
+  "listGone": "De lijst is weg.",
+  "rowNotEmpty": "De rij onder de lijst is niet leeg, dus de lijst kan er niet in groeien",
+  "undo.edit": "record bewerken",
+  "undo.new": "Nieuw record"
+}

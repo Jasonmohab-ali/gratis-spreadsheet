@@ -1,0 +1,5 @@
+{
+  "menu": "Menu",
+  "noMatches": "Geen overeenkomsten",
+  "results": "{count, plural, one {{count} ▁resultaat} other {{count} ▁resultaten}}"
+}

@@ -1,0 +1,9 @@
+{
+  "chooseValue": "Een waarde kiezen",
+  "next": "Volgende opties",
+  "noMatches": "Geen overeenkomende opties",
+  "previous": "Vorige opties",
+  "range": "{from}–{to} van {count} opties",
+  "searchLabel": "Zoeklijstopties",
+  "searchPlaceholder": "Zoekopties"
+}

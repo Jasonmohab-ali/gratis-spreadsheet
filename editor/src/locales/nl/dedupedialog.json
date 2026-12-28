@@ -1,0 +1,13 @@
+{
+  "cant": "Kan geen duplicaten verwijderen uit {range}",
+  "column": "Kolom {column}",
+  "columnHead": "{column} · {head}",
+  "columns": "Kolommen om te vergelijken",
+  "intro": "Rijen in {range} die herhalen een eerdere rij worden verwijderd; de eerste van elk verblijf.",
+  "noColumns": "Kies ten minste één kolom om te vergelijken",
+  "none": "Geen dubbele rijen gevonden",
+  "protected": "Dit blad is beschermd. Verwijder het om duplicaten te verwijderen",
+  "removed": "{count, plural, one {▁Verwijderd {count} ▁dubbele▁rij} other {▁Verwijderd {count} ▁dubbele▁rijen}}",
+  "selectAll": "Alles selecteren",
+  "title": "Duplicaten verwijderen"
+}

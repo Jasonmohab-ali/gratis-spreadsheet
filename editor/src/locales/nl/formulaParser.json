@@ -1,0 +1,12 @@
+{
+  "arrayRowsWidth": "Array rijen moeten dezelfde breedte hebben",
+  "badReference": "Onjuiste verwijzing",
+  "emptyArray": "Lege array",
+  "expected": "Verwacht {what}",
+  "expectedIntersectingReference": "Verwachtte een kruisende referentie",
+  "expectedReferenceAfterColon": "Verwachtte een referentie na \":\"",
+  "onlyCellSpills": "Slechts één cel kan # dragen voor het morsen",
+  "spanCannotSpill": "Een 3D span kan niet dragen #",
+  "unexpectedEnd": "Onverwacht einde van de formule",
+  "unexpectedToken": "Onverwacht token"
+}

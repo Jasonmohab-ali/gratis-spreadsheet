@@ -1,0 +1,5 @@
+{
+  "nameMissing": "Typ een naam voor het uitzicht.",
+  "nameTaken": "Een uitzicht met die naam bestaat al.",
+  "nameTooLong": "Een weergavenaam kan hooguit zijn {max} karakters."
+}

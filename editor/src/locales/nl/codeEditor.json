@@ -1,0 +1,20 @@
+{
+  "completion.global": "wereldwijd",
+  "completion.inThisScript": "in dit script",
+  "completion.keyword": "sleutelwoord",
+  "completion.workbook": "de werkmap doorgegeven aan hoofd",
+  "completions": "Voltooiing",
+  "description": "Tabbladen; druk op Escape, dan Tab, om uit de editor te stappen.",
+  "find.close": "Dichtbij zoeken",
+  "find.count": "{current} van {total}",
+  "find.label": "Zoeken in script",
+  "find.matchCase": "Match case",
+  "find.next": "Volgende wedstrijd",
+  "find.noResults": "Geen resultaten",
+  "find.placeholder": "Zoeken",
+  "find.previous": "Vorige overeenkomst",
+  "find.replaceAll": "Alles",
+  "find.replaceWith": "vervangen door:",
+  "find.replaced": "Vervangen {count}",
+  "scriptCode": "Script-code"
+}

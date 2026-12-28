@@ -1,0 +1,21 @@
+{
+  "altText.how": "Klik met de rechtermuisknop op het object, open zijn alt tekst, en schrijf een korte beschrijving, of markeer het als decoratief.",
+  "altText.label": "Object heeft geen beschrijving",
+  "altText.why": "Mensen die het scherm niet kunnen zien vertrouwen op een korte beschrijving om te weten wat een foto, grafiek of vorm toont.",
+  "cellPicture": "Foto in {cell} ({sheet})",
+  "contrast.how": "Kies▁een▁donkerdere lettertypekleur of▁een▁lichtere vulling▁zodat de▁tekst▁een contrastverhouding▁heeft van ten▁minste 4.5:1.",
+  "contrast.label": "Tekst is moeilijk te zien tegen zijn vulling",
+  "contrast.why": "Tekst die zich niet onderscheidt van zijn achtergrond is moeilijk te lezen voor mensen met een laag gezichtsvermogen of kleurblindheid.",
+  "merged.how": "Ontvouw de cellen, centreer de tekst over de kolommen of wrap het in plaats daarvan.",
+  "merged.label": "Cellen worden samengevoegd",
+  "merged.why": "Schermlezers verliezen aantal rijen en kolommen in samengevoegde cellen, waardoor het blad moeilijk te volgen.",
+  "place": "{name} ({sheet})",
+  "sheetName.how": "Dubbelklik op het tabblad Sheet en geef het een naam die de inhoud beschrijft.",
+  "sheetName.label": "Sheet heeft nog steeds zijn standaardnaam",
+  "sheetName.why": "Een bladnaam die zegt wat het blad bevat helpt mensen hun weg te vinden zonder ze te openen.",
+  "status.noIssues": "Toegankelijkheid gecontroleerd",
+  "status.reviewSuggested": "Toegankelijkheid: herziening voorgesteld",
+  "tableHeader.how": "Selecteer de tabel en schakel de rij met de kop van de tabel in.",
+  "tableHeader.label": "Tabel heeft geen koprij",
+  "tableHeader.why": "Zonder een headerrij kunnen gebruikers van de schermlezer niet zeggen wat elke kolom van een tabel bevat."
+}

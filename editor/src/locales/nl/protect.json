@@ -1,0 +1,18 @@
+{
+  "alreadyProtected": "{range} is al beschermd",
+  "cancelEdit": "Bewerken annuleren",
+  "description": "Omschrijving",
+  "descriptionPlaceholder": "Waarom deze cellen vergrendeld zijn (facultatief)",
+  "empty": "Niets op dit blad is nog beschermd.",
+  "intro": "Edits binnen een beschermd bereik worden geweigerd totdat het hier onbeschermd is. Om een heel blad te vergrendelen, gebruik dan het tabmenu.",
+  "protect": "Beveiligen",
+  "protected": "Beschermd",
+  "protectedToast": "{range} beschermd",
+  "range": "Bereik",
+  "rangeLike": "Voer een bereik in zoals B2:D9",
+  "rangeOnSheet": "Voer een bereik in op dit blad",
+  "title": "Beschermd bereik",
+  "unprotect": "Detecteren",
+  "unprotectRange": "Detecteren {range}",
+  "unprotected": "{range} onbeschermd"
+}

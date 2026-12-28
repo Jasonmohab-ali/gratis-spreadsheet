@@ -1,0 +1,33 @@
+{
+  "name": "gratis-spreadsheet",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix ../editor run build && node prepare.mjs && next build --webpack && node offline.mjs",
+    "dev": "npm --prefix ../editor run build && node prepare.mjs && next dev",
+    "test": "node --test test/*.test.mjs",
+    "lint": "eslint app",
+    "typecheck": "tsc --noEmit",
+    "test:browser": "playwright test"
+  },
+  "dependencies": {
+    "lucide-react": "1.96.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.3",
+    "fake-indexeddb": "6.2.9",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

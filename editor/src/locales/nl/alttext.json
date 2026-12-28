@@ -1,0 +1,11 @@
+{
+  "decorativeHelp": "Decoratieve objecten voegen visuele interesse toe maar zijn niet informatief (bijvoorbeeld stilistische grenzen). Mensen die schermlezers gebruiken zullen horen dat deze decoratief zijn.",
+  "descriptionLabel": "Alt tekstbeschrijving",
+  "markDecorative": "Markeren als decoratieve",
+  "placeholder": "Beschrijf dit voor iemand die het niet ziet.",
+  "prompt": "Hoe zou je dit object en zijn context beschrijven aan iemand die blind is of een laag zicht heeft?",
+  "readFromText": "De afbeelding is leeg gelaten en wordt uit de tekst voorgelezen.",
+  "title": "Alttekst",
+  "undoEdit": "Alt tekst bewerken",
+  "useDiagramText": "De tekst van het diagram gebruiken"
+}

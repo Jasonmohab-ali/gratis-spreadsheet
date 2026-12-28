@@ -1,0 +1,21 @@
+{
+  "aspect": "{kind, select, square {{ratio}} landscape {{ratio} ▁landschap} other {{ratio} portret}}",
+  "aspectRatio": "Aspect verhouding",
+  "crop": "Bijsnijden",
+  "frame": "Deel van de afbeelding bewaard",
+  "free": "Vrij",
+  "handle.bottom": "Onderkant bijsnijden (pijltjestoetsen)",
+  "handle.bottomLeft": "Bijsnijden van de linker onderkant (pijltjestoetsen)",
+  "handle.bottomRight": "Rechts onderkant bijsnijden (pijltjestoetsen)",
+  "handle.left": "Bijsnijden van linkerrand (pijltjestoetsen)",
+  "handle.right": "Rechterkant bijsnijden (pijltjestoetsen)",
+  "handle.top": "Bovenrand bijsnijden (pijltjestoetsen)",
+  "handle.topLeft": "Bijsnijden linksbovenrand (pijltjestoetsen)",
+  "handle.topRight": "Bijsnijden rechtsboven (pijltjestoetsen)",
+  "move": "Het gewas verplaatsen (pijltjestoetsen)",
+  "moveTip": "Sleep om het gewas te verplaatsen",
+  "original": "Oorspronkelijk",
+  "readout": "Houdt: {w} × {h} pixels op het vel ({percent}% of the picture)",
+  "showAll": "Alles tonen",
+  "title": "Afbeelding bijsnijden"
+}

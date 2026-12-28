@@ -1,0 +1,15 @@
+{
+  "name.cellLike": "Dat lijkt op een celreferentie.",
+  "name.characters": "Namen beginnen met een letter of onderstreping en gebruiken alleen letters, cijfers, onderstrepingen en perioden",
+  "name.empty": "Geef een naam",
+  "name.taken": "Die naam is al gebruikt",
+  "name.tooLong": "Die naam is te lang.",
+  "style.blue": "Blauw",
+  "style.gray": "Grijs",
+  "style.green": "Groen",
+  "style.light": "Licht",
+  "style.none": "Geen",
+  "style.orange": "sinaasappel",
+  "style.purple": "Paars",
+  "style.red": "Rood"
+}

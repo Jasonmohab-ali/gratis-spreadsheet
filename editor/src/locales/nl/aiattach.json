@@ -1,0 +1,10 @@
+{
+  "empty": "{name} is leeg.",
+  "tooLarge": "{name} is {size}; de▁grootste {kind, select, pdf {PDF} image {▁afbeelding} other {{kind}}} de▁assistent▁neemt is {max}.",
+  "tooMany": "Tot {max} bestanden kunnen gaan met één bericht.",
+  "tooManyPages": "These PDFs have about {pages} pagina's samen; de assistent leest hooguit {max} Stuur er een paar met je volgende bericht.",
+  "tooMuch": "Deze bestanden komen naar {size} samen; de assistent neemt ten hoogste {max} Stuur er een paar met je volgende bericht.",
+  "unreadable": "{name} ▁kan▁niet▁gelezen▁worden door de▁assistent.▁Voeg▁een▁afbeelding,▁een PDF of▁een▁tekstbestand▁zoals▁een CSV▁toe.",
+  "unreadableThis": "▁Dit▁bestand▁kan▁niet▁gelezen▁worden door de▁assistent.▁Voeg▁een▁afbeelding,▁een PDF of▁een▁tekstbestand▁zoals▁een CSV▁toe.",
+  "useImport": "Om binnen te halen. {name}, use File › Import. The assistant reads images, PDFs and text files."
+}

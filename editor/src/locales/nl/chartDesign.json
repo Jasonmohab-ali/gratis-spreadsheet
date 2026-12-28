@@ -1,0 +1,16 @@
+{
+  "colorfulPalette": "Kleurrijk palet {n}",
+  "layout": "Indeling {n}",
+  "monochromaticPalette": "Monochromatisch palet {n}",
+  "positionAbove": "Boven",
+  "positionBelow": "Hieronder",
+  "positionBestFit": "Best passend",
+  "positionCenter": "Midden",
+  "positionInsideBase": "Binnenbasis",
+  "positionInsideEnd": "Binnenkant einde",
+  "positionLeft": "Links",
+  "positionOutsideEnd": "Buiteneinde",
+  "positionRight": "Rechts",
+  "positionShow": "Tonen",
+  "style": "Stijl {n}"
+}

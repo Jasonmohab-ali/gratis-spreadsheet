@@ -1,0 +1,16 @@
+{
+  "current": "{name} (huidig)",
+  "detail": "Filters ingesteld in een weergave blijven in het; de standaardweergave anderen zien is links zoals het is.",
+  "duplicate": "Dit blad heeft al een uitzicht met die naam.",
+  "duplicateView": "Dupliceren",
+  "empty": "Deze sheet heeft geen opgeslagen views. Kies Nieuw in Beeld .Sheet View om er een te starten.",
+  "rename": "Naam wijzigen…",
+  "renameTitle": "Beeld hernoemen",
+  "sheetViews": "Beelden in blad",
+  "switchTo": "Schakelen naar",
+  "title": "Opties voor bladweergave",
+  "tooLong": "Een weergavenaam kan hooguit zijn {max} karakters.",
+  "typeName": "Typ een naam voor het uitzicht.",
+  "viewsOf": "Standpunten van {name}",
+  "viewsOfThisSheet": "Weergaven van dit blad"
+}

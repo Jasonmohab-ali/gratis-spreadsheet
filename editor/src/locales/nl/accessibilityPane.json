@@ -1,0 +1,13 @@
+{
+  "additionalInfo": "Aanvullende informatie",
+  "close": "Toegankelijkheid sluiten",
+  "errors": "Fouten ({count})",
+  "howToFix": "Hoe vast te stellen:",
+  "noIssues": "Geen problemen met de toegankelijkheid gevonden. Mensen met een handicap moeten geen moeite hebben met het lezen van dit werkboek.",
+  "results": "Inspectieresultaten",
+  "ruleCount": "{label} ({count})",
+  "tips": "Tips ({count})",
+  "title": "Toegankelijkheid",
+  "warnings": "Waarschuwingen ({count})",
+  "whyFix": "Waarom Fix:"
+}

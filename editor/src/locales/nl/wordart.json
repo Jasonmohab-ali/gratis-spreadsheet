@@ -1,0 +1,12 @@
+{
+  "menuLabel": "WordArt",
+  "style.accentOutline": "Accent met omtrek",
+  "style.deepShadow": "Vet met diepe schaduw",
+  "style.glow": "Gloeiend accent",
+  "style.hollow": "Hol accent",
+  "style.inkShadow": "Inkt met schaduw",
+  "style.paperShadow": "Papier over accent, met schaduw",
+  "style.plainAccent": "Gewoon accent",
+  "style.softGlow": "Tekst met zachte gloei",
+  "styles": "WordArt-stijlen"
+}

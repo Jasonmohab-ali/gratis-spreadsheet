@@ -1,0 +1,13 @@
+{
+  "bringForward": "Naar voren brengen",
+  "close": "Selectiepaneel sluiten",
+  "empty": "Er zijn geen grafieken, afbeeldingen, vormen of tekstvakjes op dit blad.",
+  "hideAll": "Alles verbergen",
+  "hideObject": "Verbergen {name}",
+  "objectName": "Objectnaam",
+  "objects": "Objecten op dit blad",
+  "sendBackward": "Achterwaarts sturen",
+  "showAll": "Alles tonen",
+  "showObject": "Tonen {name}",
+  "title": "Selectie"
+}

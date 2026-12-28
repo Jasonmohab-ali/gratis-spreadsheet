@@ -1,0 +1,18 @@
+{
+  "nameProblem.badCharacters": "A script name cannot contain \\ / : * ? \" < > |",
+  "nameProblem.blank": "Voer een naam in voor het script",
+  "nameProblem.taken": "Er is al een script genaamd \"{name}\"",
+  "nameProblem.tooLong": "Een scriptnaam kan hooguit {max} tekens",
+  "sample.headerRow.description": "Maakt de eerste rij van de gegevens vet met een vulling en een onderrand, en bevriest het op zijn plaats.",
+  "sample.headerRow.name": "Stijl en bevries de koprij",
+  "sample.highlightDuplicates.description": "Schildert elke waarde die meer dan één keer in de selectie verschijnt (of het hele vel wanneer een enkele cel is geselecteerd).",
+  "sample.highlightDuplicates.name": "Duplicaten markeren",
+  "sample.removeBlankRows.description": "Verwijdert elke volledig lege rij in de gegevens van het actieve blad.",
+  "sample.removeBlankRows.name": "Lege rijen verwijderen",
+  "sample.sumEachColumn.description": "▁Voegt▁een vetgedrukte▁Totaal▁rij▁toe▁onder de▁gegevens met▁een SUM voor▁elke▁kolom die▁getallen▁bevat.",
+  "sample.sumEachColumn.name": "Som van elke kolom",
+  "sample.tableOfContents.description": "Voegt een Inhoudsopgave blad aan de voorzijde lijst elke blad, elke naam een link naar het.",
+  "sample.tableOfContents.name": "Maak een inhoudsopgave",
+  "sample.unhideEverything.description": "Toont elk verborgen blad, rij en kolom in het werkboek.",
+  "sample.unhideEverything.name": "Alles verwijderen"
+}

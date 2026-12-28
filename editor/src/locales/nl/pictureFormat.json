@@ -1,0 +1,11 @@
+{
+  "cropAspect": "{ratio} ({kind, select, square {▁vierkant} landscape {▁landschap} other {portret}})",
+  "style.blackFrame": "Zwarte frame",
+  "style.dropShadow": "Slagschaduw",
+  "style.none": "Geen stijl",
+  "style.oval": "Oval",
+  "style.rounded": "Afgeronde hoeken",
+  "style.roundedFrame": "Afgerond frame",
+  "style.thinBorder": "Dunne rand",
+  "style.whiteFrame": "Wit frame"
+}

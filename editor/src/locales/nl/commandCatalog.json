@@ -1,0 +1,6 @@
+{
+  "choice": "{menu}: {choice}",
+  "ribbon": "Lint",
+  "ribbonGroup": "{tab} ▸ {group} (Lint)",
+  "ribbonTab": "{tab} (Lint)"
+}

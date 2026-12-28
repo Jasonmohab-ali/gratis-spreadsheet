@@ -1,0 +1,19 @@
+{
+  "recent": "Onlangs gebruikte symbolen",
+  "searchLabel": "Zoeksymbolen",
+  "searchPlaceholder": "Zoeken op naam of code",
+  "subset": "Subset",
+  "subset.arrows": "Pijlen",
+  "subset.currency": "Valutasymbolen",
+  "subset.dingbats": "Dingbats",
+  "subset.greek": "Grieks",
+  "subset.latin1": "Latijn-1 Supplement",
+  "subset.letterlike": "Briefachtige symbolen",
+  "subset.math": "Wiskundige exploitanten",
+  "subset.misc": "Diverse symbolen",
+  "subset.numberForms": "Nummerformulieren",
+  "subset.punctuation": "Algemene interpunctie",
+  "subset.shapes": "Geometrische vormen",
+  "symbols": "Symbolen",
+  "title": "Symbol"
+}

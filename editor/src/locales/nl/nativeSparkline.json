@@ -1,0 +1,5 @@
+{
+  "label": "{kind, select, winLoss {Win/verlies-sparkline, {count} ▁waarden, minimum {min}, maximum {max}} column {Column Sparkline, {count} ▁waarden, minimum {min}, maximum {max}} other {Lijn Sparkline, {count} ▁waarden, minimum {min}, maximum {max}}}",
+  "labelEmpty": "{kind, select, winLoss {Win/verlies-sparkline,▁geen numerieke▁waarden} column {▁Kolom sparkline,▁geen numerieke▁waarden} other {Line sparkline,▁geen numerieke▁waarden}}",
+  "labelUnavailable": "{kind, select, winLoss {Win/verlies sparkline,▁bron▁niet▁beschikbaar} column {▁Kolom sparkline,▁bron▁niet▁beschikbaar} other {Lijn sparkline,▁bron▁niet▁beschikbaar}}"
+}

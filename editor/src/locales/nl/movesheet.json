@@ -1,0 +1,17 @@
+{
+  "beforeSheet": "Voor het werkblad",
+  "changed": "Het werkblad of de bestemming is gewijzigd. Controleer uw selectie en probeer het opnieuw.",
+  "chooseDestination": "Kies een bestemming",
+  "copyToAnother": "Kopiëren naar een ander spreadsheet...",
+  "createCopy": "Een kopie maken",
+  "destinationGone": "Kies een andere bestemming; het geselecteerde blad is niet meer beschikbaar.",
+  "end": "Einde werkboek",
+  "failed": "Kon dit blad niet verplaatsen of kopiëren. Controleer uw selectie en probeer het opnieuw.",
+  "move": "Verplaatsen",
+  "protected": "De werkmap. structuur is beschermd. Unprotect it under Review • Protect Workbook to move or copy sheets.",
+  "sheet": "Sheet: {name}",
+  "thisSpreadsheet": "Deze spreadsheet",
+  "title": "Verplaatsen of kopiëren",
+  "toWorkbook": "Naar werkboek",
+  "unavailable": "Deze sheet is niet meer beschikbaar. Sluit het dialoogvenster en selecteer een sheet."
+}

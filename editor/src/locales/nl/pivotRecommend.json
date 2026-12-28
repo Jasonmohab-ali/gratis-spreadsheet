@@ -1,0 +1,5 @@
+{
+  "countBy": "Aantal {value} door {category}",
+  "sumBy": "Som van {value} door {category}",
+  "sumByTwo": "Som van {value} door {rows} en {cols}"
+}

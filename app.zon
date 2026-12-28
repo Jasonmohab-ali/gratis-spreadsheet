@@ -1,0 +1,31 @@
+.{
+    .id = "nl.jasonmohabali.gratis-spreadsheet",
+    .name = "gratis-spreadsheet",
+    .display_name = "Gratis Spreadsheet",
+    .version = "0.1.0",
+    .platforms = .{"linux"},
+    .permissions = .{},
+    .capabilities = .{"webview"},
+    .frontend = .{
+        .dist = "frontend/out",
+        .entry = "index.html",
+        .spa_fallback = true,
+        .dev = .{
+            .url = "http://127.0.0.1:3000/",
+            .command = .{ "npm", "--prefix", "frontend", "run", "dev" },
+            .ready_path = "/",
+            .timeout_ms = 30000,
+        },
+    },
+    .security = .{
+        .navigation = .{
+            .allowed_origins = .{ "zero://app", "zero://inline", "http://127.0.0.1:3000" },
+            .external_links = .{ .action = "open_system_browser", .allowed_urls = .{ "https://github.com/Jasonmohab-ali/gratis-spreadsheet", "https://github.com/Jasonmohab-ali/gratis-spreadsheet/releases/latest" } },
+        },
+    },
+    .web_engine = "system",
+    .cef = .{ .dir = "third_party/cef/macos", .auto_install = false },
+    .windows = .{
+        .{ .label = "main", .title = "Gratis Spreadsheet", .width = 1280, .height = 850, .restore_state = true },
+    },
+}

@@ -1,0 +1,14 @@
+{
+  "all": "Alles",
+  "allHint": "Inhoud en opmaak",
+  "alreadyMatch": "Die cellen komen al overeen op elk gegroepeerd blad.",
+  "contents": "Inhoud",
+  "contentsHint": "Waarden en formules; elk blad behoudt zijn opmaak",
+  "fill": "Vullen",
+  "filled": "{count, plural, one {Gevuld {ranges} over {count} sheet} other {Gevuld {ranges} over {count} ▁vellen}}",
+  "formats": "Formaten",
+  "formatsHint": "Alleen formatteren; elk blad behoudt zijn waarden",
+  "intro": "Kopieën {ranges} van {sheet} naar dezelfde cellen van {sheets}.",
+  "listJoin": "{a}, {b}",
+  "title": "Vullen over werkbladen"
+}

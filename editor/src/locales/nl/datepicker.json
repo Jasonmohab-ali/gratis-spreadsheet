@@ -1,0 +1,18 @@
+{
+  "calendar": "Agenda",
+  "dayLabel": "{day} {month} {year}",
+  "invalid": "Deze datum voldoet niet aan de celvalidatieregel.",
+  "nextMonth": "Volgende maand",
+  "pickADate": "Kies een datum",
+  "previousMonth": "Vorige maand",
+  "protected": "{cell} is beschermd. Bescherm het om een datum te kiezen",
+  "today": "Vandaag",
+  "undoPick": "Datum kiezen",
+  "weekdayFri": "Vr",
+  "weekdayMon": "Ma",
+  "weekdaySat": "Sa",
+  "weekdaySun": "Su",
+  "weekdayThu": "Do",
+  "weekdayTue": "Di",
+  "weekdayWed": "We"
+}

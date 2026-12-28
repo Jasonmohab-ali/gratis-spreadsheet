@@ -1,0 +1,9 @@
+{
+  "duplicateSheetName": "Twee lakens worden genoemd \"{name}\"; the file may be damaged",
+  "passwordProtected": "Dit werkboek is beveiligd met een wachtwoord. Verwijder het wachtwoord in het programma dat het heeft ingesteld, dan opent u het bestand hier",
+  "sheetUnreadable": "Blad \"{name}\" could not be read; the file may be damaged",
+  "tooManyCells": "Dit bestand is te groot om hier te openen: het bevat meer cellen dan een blad kan",
+  "unpacksTo": "Dit bestand is te groot om hier te openen: de delen uitpakken naar {size} MB",
+  "unpacksToMoreThan": "Dit bestand is te groot om hier te openen: de onderdelen uitpakken naar meer dan {size} MB",
+  "unreadable": "Dit bestand kon niet worden gelezen. Het kan beschadigd of onvolledig zijn, of niet een spreadsheet"
+}

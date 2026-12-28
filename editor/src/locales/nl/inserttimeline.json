@@ -1,0 +1,17 @@
+{
+  "caption": "Titel",
+  "choose": "Choose the date fields of PivotTable {name} filteren met een tijdlijn.",
+  "couldNotInsert": "De tijdlijn kon niet worden ingevoegd.",
+  "dateFields": "Datumvelden",
+  "filters": "Filters PivotTable {name} door {field}.",
+  "inserted": "▁Tijdlijn▁ingevoegd. Klik op▁een▁periode, of sleep over▁meerdere, om de PivotTable te filteren",
+  "noDates": "PivotTable {name} heeft geen veld van data om een tijdlijn te bouwen van",
+  "settingsTitle": "Tijdlijninstellingen",
+  "show.header": "Kop",
+  "show.lockPosition": "Positie vergrendelen",
+  "show.print": "Tijdlijn afdrukken",
+  "show.scrollbar": "Schuifbalk",
+  "show.selectionLabel": "Selectielabel",
+  "show.timeLevel": "Tijdniveau",
+  "title": "Tijdlijnen invoegen"
+}

@@ -1,0 +1,14 @@
+{
+  "done": "Tabel {name} nu dekt {range}",
+  "enterRange": "Voer een bereik in op dit blad, zoals A1:D20.",
+  "failed": "De tafel kon daar niet worden verkleind.",
+  "gone": "Deze tabel bestaat niet meer.",
+  "hint": "De headers moeten in dezelfde rij blijven en het resulterende tabelbereik moet het oorspronkelijke tabelbereik overlappen.",
+  "mustOverlap": "Het nieuwe bereik moet het oorspronkelijke tabelbereik overlappen.",
+  "newRange": "Nieuw gegevensbereik",
+  "prompt": "Selecteer het nieuwe gegevensbereik voor uw tabel:",
+  "protected": "Dit blad is beschermd. Ontdekt het om de grootte van de tafel te wijzigen.",
+  "sameRow": "De headers moeten op dezelfde rij blijven staan.",
+  "title": "Groottetabel wijzigen",
+  "useSelection": "Selectie gebruiken"
+}

@@ -1,0 +1,6 @@
+{
+  "daysAgo": "{count, plural, one {# ▁dag▁geleden} other {# ▁dagen▁geleden}}",
+  "hoursAgo": "{count, plural, one {# ▁uur▁geleden} other {# ▁uren▁geleden}}",
+  "justNow": "Net",
+  "minutesAgo": "{count} min geleden"
+}

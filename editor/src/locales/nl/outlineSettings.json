@@ -1,0 +1,12 @@
+{
+  "applyStyles": "Stijlen toepassen",
+  "autoStyles": "Automatische stijlen",
+  "autoStylesHint": "Stel de rijen en kolommen vetgedrukt in wanneer de omtrek wordt aangemaakt.",
+  "below": "Overzichtsrijen onder detail",
+  "belowHint": "Totalen komen na de rijen die ze optellen; uit, ze hoofden ze.",
+  "create": "Aanmaken",
+  "direction": "Richting",
+  "right": "Samenvatting van kolommen rechts van detail",
+  "rightHint": "Totalen komen na de kolommen die ze optellen; uit, ze leiden hen.",
+  "title": "Omtrekinstellingen"
+}

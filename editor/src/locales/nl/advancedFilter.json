@@ -1,0 +1,15 @@
+{
+  "action": "Actie",
+  "badCopyTo": "Voer in▁waar de records te▁kopiëren,▁zoals $J$1",
+  "badCriteria": "Voer▁het criteriabereik in,▁zoals $F$1:$G$3",
+  "badList": "Voer▁het▁lijstbereik in op▁dit▁blad,▁zoals $A$1:$D$40",
+  "copied": "{count, plural, one {{count} record▁gekopieerd} other {{count} records▁gekopieerd}}",
+  "copy": "Kopiëren naar een andere locatie",
+  "copyTo": "Kopiëren naar:",
+  "criteriaRange": "Criteriabereik:",
+  "inPlace": "Filter de lijst, op zijn plaats",
+  "listRange": "Lijstbereik:",
+  "shown": "{shown} van {total} getoonde records",
+  "title": "Geavanceerd filter",
+  "unique": "Uitsluitend unieke records"
+}

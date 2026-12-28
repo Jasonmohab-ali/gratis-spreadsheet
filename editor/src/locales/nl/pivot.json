@@ -1,0 +1,16 @@
+{
+  "range.noData": "Het bereik heeft een header rij en ten minste een rij gegevens nodig",
+  "range.none": "Kies de gegevens om samen te vatten",
+  "range.tooManyRows": "Dat bereik houdt {rows, number} gegevensrijen; een draaitabel geeft een samenvatting tot {max, number}",
+  "range.twoColumns": "Het bereik heeft minstens twee kolommen nodig",
+  "refresh.changed": "De PivotTable op▁dit▁blad is▁gewist of▁gewijzigd▁sinds▁het▁werd▁gebouwd,▁dus▁het▁werd▁niet▁vernieuwd",
+  "refresh.fieldGone": "Het veld{field}” is no longer in the PivotTable's source",
+  "refresh.noRows": "Het rijenveld heeft geen waarden om te groeperen op",
+  "refresh.none": "▁Deze sheet▁heeft▁geen▁pivottabel om te▁vernieuwen",
+  "refresh.overwrite": "De▁vernieuwde PivotTable▁zou▁betrekking▁hebben op▁cellen▁naast▁het die▁gegevens▁bevatten",
+  "refresh.protected": "▁Dit▁blad is▁beschermd.▁Bescherm▁het om de PivotTable te▁vernieuwen",
+  "refresh.sourceGone": "De▁brongegevens van de PivotTable▁zijn▁verdwenen",
+  "refresh.tableGone": "De PivotTable is▁weg van▁dit▁blad",
+  "tooManyColumns": "Deze spil moet {cols} kolommen; een blad ondersteunt {max}. Choose a columns field with fewer categories, or choose None.",
+  "tooManyRows": "Deze spil moet {rows} rijen; een blad ondersteunt {max}. Choose a rows field with fewer categories or a smaller source range."
+}

@@ -1,0 +1,8 @@
+{
+  "invalidSheetSpan": "Ongeldige bladbreedte",
+  "numberOutOfRange": "Aantal buiten bereik",
+  "unclosedBracket": "Ongesloten \"[\"",
+  "unexpectedCharacter": "Onverwacht teken \"{ch}\"",
+  "unknownErrorLiteral": "Onbekende fout letterlijk",
+  "unterminatedString": "Onbeëindigde tekenreeks"
+}

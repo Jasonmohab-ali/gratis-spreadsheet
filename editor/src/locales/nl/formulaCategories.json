@@ -1,0 +1,17 @@
+{
+  "additional": "Extra",
+  "compatibility": "Verenigbaarheid",
+  "cube": "Kubus",
+  "database": "Database",
+  "dateTime": "Datum & tijd",
+  "engineering": "Techniek",
+  "financial": "Financieel",
+  "functionsOf": "{category} functies",
+  "information": "Informatie",
+  "logical": "Logisch",
+  "lookupReference": "Opzoeken & referentie",
+  "mathTrig": "Wiskunde & Trig",
+  "statistical": "Statistiek",
+  "text": "Tekst",
+  "web": "Web"
+}

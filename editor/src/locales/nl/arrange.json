@@ -1,0 +1,13 @@
+{
+  "name.chart": "Grafiek {n}",
+  "name.equation": "Vergelijking {n}",
+  "name.group": "Groep {n}",
+  "name.picture": "Afbeelding {n}",
+  "name.scrollBar": "Schuifbalk {n}",
+  "name.shape": "Vorm {n}",
+  "name.slicer": "Snijmachine {n}",
+  "name.smartArt": "SmartArt {n}",
+  "name.textBox": "Tekstvak {n}",
+  "name.timeline": "Tijdlijn {n}",
+  "name.wordArt": "WordArt {n}"
+}

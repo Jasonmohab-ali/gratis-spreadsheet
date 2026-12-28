@@ -1,0 +1,13 @@
+{
+  "blank": "(Blank)",
+  "cacheUnavailable": "De gekoppelde draaicache is niet beschikbaar.",
+  "clearFilter": "Filter wissen",
+  "columnUnavailable": "De gekoppelde tabelkolom is niet beschikbaar.",
+  "couldNotUpdate": "De snijmachine kon niet worden bijgewerkt.",
+  "filterValues": "Filterwaarden",
+  "itemOf": "Post {n} van {total}",
+  "itemOfNoData": "Post {n} van {total}. No matching data under the other filters",
+  "multiSelect": "Meer selecteren",
+  "noItems": "Geen items",
+  "slicer": "Snijmachine"
+}

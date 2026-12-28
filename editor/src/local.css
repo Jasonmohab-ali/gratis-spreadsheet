@@ -1,0 +1,36 @@
+.apps-btn,
+.user-btn,
+.account-button,
+.ai-toggle,
+.ed-share,
+.as-title-button,
+.as-fab,
+puter-user-menu {
+  display: none !important;
+}
+:focus-visible {
+  outline: 2px solid #0050bd;
+  outline-offset: -2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+.formula-bar .name-menu-btn,
+.zoom-btn.status-view,
+.ed-header .ed-title-details,
+.ribbon-split .split-arrow {
+  min-width: 24px;
+  min-height: 24px;
+}
+.ed-header .ed-title-details {
+  margin-left: 0;
+}
+.canvas-ruler-tick span {
+  color: var(--ink);
+}

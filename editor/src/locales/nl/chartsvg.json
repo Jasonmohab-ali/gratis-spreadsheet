@@ -1,0 +1,17 @@
+{
+  "andMore": "…and {count} meer",
+  "bubbleTip": "{point},▁grootte {size}",
+  "bubbleTipBlank": "{point},▁maat▁leeg",
+  "chartLabel": "{type} grafiek",
+  "dataTable": "Grafiekgegevens",
+  "histogramCount": "Aantal",
+  "noNonzero": "Geen niet-nul nummers om te grafiek",
+  "noNumbers": "Geen nummers om te diagrammen",
+  "other": "Overige gevallen",
+  "otherSlices": "Overige ({count} plakjes)",
+  "otherSlicesValue": "Overige ({count} plakjes): {value}",
+  "radarChart": "Radardiagram",
+  "waterfallDecrease": "Verlaag",
+  "waterfallIncrease": "Toename",
+  "waterfallTotal": "Totaal"
+}

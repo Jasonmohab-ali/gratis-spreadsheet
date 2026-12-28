@@ -1,0 +1,8 @@
+{
+  "choosePivot": "Choose the fields of PivotTable {name} om te filteren met een snijmachine.",
+  "chooseTable": "Kies de velden van de tabel {name} om te filteren met een snijmachine.",
+  "couldNotInsert": "De snijmachines konden niet worden geplaatst.",
+  "fields": "Velden",
+  "inserted": "{count, plural, one {Slicer▁ingevoegd. Klik items om te filteren; {key}-klik om▁meerdere te▁kiezen} other {{count} Snijders▁ingevoegd. Klik op items om te filteren; {key}-klik om▁meerdere te▁kiezen}}",
+  "title": "Slicers invoegen"
+}

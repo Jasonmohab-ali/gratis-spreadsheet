@@ -1,0 +1,14 @@
+{
+  "hasSlicers": "Deze tabel heeft snijmachines. Verwijder ze voordat u de koprij verbergt.",
+  "headerProtected": "De koprij is beschermd.",
+  "needsData": "Een tabel heeft minstens één rij gegevens nodig om de koprij te verbergen.",
+  "needsHeader": "Schakel de Header Row in om filterknoppen te gebruiken.",
+  "noRoom": "Er is geen ruimte boven de tafel voor de koprij.",
+  "rowAboveProtected": "De rij boven de tabel is beschermd.",
+  "selectTable": "Selecteer eerst een tabel.",
+  "undo.hide": "Header-rij verbergen",
+  "undo.hideButtons": "Filterknoppen verbergen",
+  "undo.show": "Header-rij tonen",
+  "undo.showButtons": "Filterknoppen tonen",
+  "unprotect": "Bescherm het vel om de tabel te wijzigen."
+}

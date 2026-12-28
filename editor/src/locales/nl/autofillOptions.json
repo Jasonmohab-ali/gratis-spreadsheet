@@ -1,0 +1,15 @@
+{
+  "copy": "Cellen kopiëren",
+  "days": "Dagen vullen",
+  "flash": "Flitsvulling",
+  "formats": "Alleen formatteren vullen",
+  "months": "Maanden vullen",
+  "series": "Vullen Serie",
+  "undo.fill": "Vullen",
+  "undo.fillGrouped": "Vullen (gegroepeerde bladen)",
+  "undo.series": "Vullen serie",
+  "undo.seriesGrouped": "Vullen serie (gegroepeerde bladen)",
+  "values": "Vullen zonder formatteren",
+  "weekdays": "Weekdagen vullen",
+  "years": "Jaren vullen"
+}

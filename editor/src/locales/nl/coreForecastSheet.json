@@ -1,0 +1,13 @@
+{
+  "errors.cannotForecast": "Deze waarden kunnen niet worden voorspeld: de tijdlijn heeft een constante stap nodig",
+  "errors.constantStep": "De tijdlijn heeft een constante stap tussen zijn punten nodig",
+  "errors.endAfterStart": "De prognose moet eindigen na het begin",
+  "errors.endPastLast": "Het verwachte einde moet ten minste één stap voorbij het laatste punt zijn",
+  "errors.noNewSheet": "De werkmap zou geen nieuw blad nemen",
+  "errors.selectColumns": "Selecteer een tijdlijnkolom en een kolom met waarden ernaast",
+  "errors.startAfterHistory": "De prognose moet beginnen na ten minste drie punten van de geschiedenis",
+  "errors.threePoints": "Een prognose heeft minstens drie punten op zijn tijdlijn nodig",
+  "errors.timelineDates": "De tijdlijn moet data of nummers bevatten",
+  "errors.valuesNumbers": "De waarden moeten getallen bevatten",
+  "undo.create": "Voorspelling van werkblad aanmaken"
+}

@@ -1,0 +1,12 @@
+{
+  "accountChanged": "Je dit apparaat-account is veranderd.",
+  "bundleInvalid": "De bundel van de samenwerkingsserver is ongeldig.",
+  "bundleNotLoaded": "De collaboration server bundel kon niet geladen worden.",
+  "couldNotSync": "Kon dit werkboek niet synchroniseren.",
+  "needsPuter": "Samen bewerken heeft dit apparaat nodig. Open de spreadsheet van dit apparaat of controleer uw verbinding en probeer het dan opnieuw.",
+  "noAnswer": "De gedeelde werkmap antwoordde niet. Probeer het binnenkort opnieuw.",
+  "preparingServer": "De samenwerkingsserver voorbereiden...",
+  "startingServer": "De samenwerkingsserver wordt gestart...",
+  "stillStarting": "De samenwerkingsserver begint nog steeds. Probeer het binnenkort opnieuw.",
+  "unreachable": "Kon het gedeelde werkboek niet bereiken. Controleer uw verbinding; uw wijzigingen worden bewaard en verzonden wanneer ze terugkeren."
+}

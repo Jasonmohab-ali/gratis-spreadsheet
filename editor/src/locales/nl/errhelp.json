@@ -1,0 +1,10 @@
+{
+  "calcBareFunction": "#CALC!: {text} is een functie: noem het met haakjes, zoals in {name}(…).",
+  "nameNoFunction": "#NAME?: There is no function called {name}.",
+  "nameNoFunctionGuess": "#NAME?: There is no function called {name}Bedoel je {guess}?",
+  "nameNotRangeFunction": "#NAME?: {name} Bedoel je de functie? {fn}()?",
+  "nameUnknownGuess": "#NAME?: {name} is geen genaamd bereik, tabel, of functie. {guess}?",
+  "nameUnknownText": "#NAME?: {name} is geen benoemd bereik, tabel, of functie. Tekst heeft citaten nodig: \"...\"",
+  "refDeletedSheet": "#REF!: {ref} verwijst naar een blad dat is verwijderd.",
+  "refNoSheet": "#REF!: There is no sheet named \"{sheet}\"Het▁kan hernoemd of▁geschrapt▁zijn."
+}

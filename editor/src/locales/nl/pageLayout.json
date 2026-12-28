@@ -1,0 +1,20 @@
+{
+  "addFooter": "Voettekst toevoegen",
+  "addHeader": "Header toevoegen",
+  "element.currentDate": "Huidige datum",
+  "element.currentTime": "Huidige tijd",
+  "element.fileName": "Bestandsnaam",
+  "element.filePath": "Bestandspad",
+  "element.numberOfPages": "Aantal pagina's",
+  "element.pageNumber": "Paginanummer",
+  "element.sheetName": "Sheetnaam",
+  "goToFooter": "Ga naar Footer",
+  "goToHeader": "Ga naar Header",
+  "headerAndFooter": "Kop & voettekst",
+  "option.alignWithMargins": "Uitlijnen met paginamarges",
+  "option.differentFirst": "Andere eerste pagina",
+  "option.differentOddEven": "Verschillende oneven & zelfs pagina's",
+  "option.scaleWithDoc": "Met document schalen",
+  "sectionLabel": "{kind, select, footer {Voettekst} firstHeader {▁Eerste▁pagina▁kop} firstFooter {Footer▁eerste▁pagina} evenHeader {▁Zelfs▁paginakop} evenFooter {▁Zelfs Page Footer} other {Kop}}, {side, select, left {▁Links} center {▁Midden} other {▁Rechts}} ▁sectie",
+  "sectionTitle": "{kind, select, footer {Voettekst} firstHeader {▁Eerste▁pagina▁kop} firstFooter {Footer▁eerste▁pagina} evenHeader {▁Zelfs▁paginakop} evenFooter {▁Zelfs Page Footer} other {Kop}}: {side, select, left {links} center {▁centrum} other {▁rechts}} ▁sectie"
+}

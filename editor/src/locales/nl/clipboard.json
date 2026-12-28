@@ -1,0 +1,7 @@
+{
+  "invalidExternalLinks": "De gekopieerde externe werkmap links zijn ongeldig. Kopieer de cellen opnieuw.",
+  "mergeDimensions": "De gekopieerde cellen en samengevoegde reeksen hebben verschillende dimensies.",
+  "missingExternalLinks": "De gekopieerde cellen missen hun externe links in het werkboek. Kopieer de cellen opnieuw.",
+  "overlappingMerges": "Deze tabel bevat overlappende samengevoegde cellen.",
+  "tooLarge": "Deze tabel is te groot om te plakken. Kopieer maximaal 200.000 cellen."
+}

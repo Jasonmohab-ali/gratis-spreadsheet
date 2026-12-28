@@ -1,0 +1,60 @@
+--- a/src/platform/linux/gtk_host.c
++++ b/src/platform/linux/gtk_host.c
+@@ -2843,2 +2843,45 @@
+ #if NATIVE_SDK_HAS_WEBKITGTK
++/* Dutch desktop editions, 2026-12-28. Keep downloads inside the user's
++ * download directory and leave previous exports untouched. WebKitGTK 6 uses
++ * filesystem paths here, unlike the URI-based GTK3 API. */
++static gboolean office_destination(WebKitDownload *download, const gchar *suggestion, gpointer data) {
++    (void)data;
++    const char *directory = g_get_user_special_dir(G_USER_DIRECTORY_DOWNLOAD);
++    g_autofree char *fallback = g_build_filename(g_get_home_dir(), "Downloads", NULL);
++    if (!directory) directory = fallback;
++    if (g_mkdir_with_parents(directory, 0700) != 0) {
++        webkit_download_cancel(download);
++        return TRUE;
++    }
++    g_autofree char *base = g_path_get_basename(suggestion && *suggestion ? suggestion : "Bestand");
++    if (base[0] == '.' || g_path_is_absolute(base)) {
++        webkit_download_cancel(download);
++        return TRUE;
++    }
++    const char *dot = strrchr(base, '.');
++    g_autofree char *stem = dot ? g_strndup(base, dot - base) : g_strdup(base);
++    webkit_download_set_allow_overwrite(download, FALSE);
++    for (unsigned i = 1; i < 10000; i++) {
++        g_autofree char *name = i == 1 ? g_strdup(base) : g_strdup_printf("%s (%u)%s", stem, i, dot ? dot : "");
++        g_autofree char *path = g_build_filename(directory, name, NULL);
++        if (!g_file_test(path, G_FILE_TEST_EXISTS | G_FILE_TEST_IS_SYMLINK)) {
++            webkit_download_set_destination(download, path);
++            return TRUE;
++        }
++    }
++    webkit_download_cancel(download);
++    return TRUE;
++}
++
++static void office_started(WebKitNetworkSession *session, WebKitDownload *download, WebKitWebView *view) {
++    (void)session;
++    if (webkit_download_get_web_view(download) != view) return;
++    const char *uri = webkit_uri_request_get_uri(webkit_download_get_request(download));
++    if (!uri || !g_str_has_prefix(uri, "blob:zero://app/")) {
++        webkit_download_cancel(download);
++        return;
++    }
++    g_signal_connect(download, "decide-destination", G_CALLBACK(office_destination), NULL);
++}
++
+ static gboolean on_decide_policy(WebKitWebView *web_view, WebKitPolicyDecision *decision, WebKitPolicyDecisionType type, gpointer data) {
+@@ -2848,2 +2891,6 @@
+     const char *uri = native_sdk_decision_uri(decision, type);
++    if (uri && g_str_has_prefix(uri, "blob:zero://app/")) {
++        webkit_policy_decision_download(decision);
++        return TRUE;
++    }
+     if (!uri || !uri[0] || strncmp(uri, "about:", 6) == 0) {
+@@ -3015,2 +3062,4 @@
+     g_signal_connect(wv, "decide-policy", G_CALLBACK(on_decide_policy), win);
++    g_signal_connect_object(webkit_web_view_get_network_session(wv), "download-started",
++        G_CALLBACK(office_started), wv, 0);
+     native_sdk_watch_webview_pointer_focus(win, wv);

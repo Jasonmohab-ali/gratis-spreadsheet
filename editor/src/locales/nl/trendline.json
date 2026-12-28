@@ -1,0 +1,17 @@
+{
+  "name": "{kind, select, linear {Lineair ({series})} exp {Expon.{series})} log {Logboek. ({series})} poly {Poly. ({series})} power {▁Vermogen ({series})} other {{series}}}",
+  "nameMovingAvg": "{period} Vooruit, vooruit.{series})",
+  "problemExpIntercept": "Een exponentiële trendlijn kan alleen ingesteld worden om boven nul over te steken.",
+  "problemExpValues": "Een exponentiële trendlijn heeft elke waarde boven nul nodig.",
+  "problemLogX": "Een logaritmische trendlijn heeft elke x waarde boven nul nodig.",
+  "problemMovingAvg": "Een bewegend gemiddelde {period} punten ten minste nodig {period} van hen.",
+  "problemPoints": "Deze trendlijn heeft minstens {need} punten met verschillende x waarden.",
+  "problemPowerValues": "Een stroomtrend heeft elke waarde boven nul nodig.",
+  "problemPowerX": "Een stroomtrendlijn heeft elke x waarde boven nul nodig.",
+  "typeExp": "Exponentieel",
+  "typeLinear": "Lineair",
+  "typeLog": "Logaritmisch",
+  "typeMovingAvg": "Bewegend gemiddelde",
+  "typePoly": "Polynoom",
+  "typePower": "Vermogen"
+}

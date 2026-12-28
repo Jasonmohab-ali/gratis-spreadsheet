@@ -1,0 +1,23 @@
+{
+  "allReferences": "Alle verwijzingen",
+  "errors.addReference": "Voeg ten minste één verwijzing toe om te consolideren",
+  "errors.enterRange": "Voer een bereik in zoals Sheet1!A1:C10",
+  "errors.resultInside": "Het resultaat zou worden geschreven in de geselecteerde cel, binnen {ref}. Select a cell outside the references first",
+  "fn.average": "Gemiddelde",
+  "fn.count": "Aantal",
+  "fn.countNums": "Aantal getallen",
+  "fn.max": "Max.",
+  "fn.min": "Min.",
+  "fn.product": "Product",
+  "fn.stdev": "StdDev",
+  "fn.stdevp": "StdDevp",
+  "fn.sum": "Som",
+  "fn.var": "Var",
+  "fn.varp": "Varp",
+  "function": "Functie",
+  "leftColumn": "Linkerkolom",
+  "reference": "Rubrieknummer",
+  "title": "Consolideren",
+  "topRow": "Bovenste rij",
+  "useLabelsIn": "Gebruik labels in"
+}

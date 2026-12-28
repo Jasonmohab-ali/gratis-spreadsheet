@@ -1,0 +1,18 @@
+{
+  "keptBy.browserCloseTab": "Die combinatie wordt bewaard door de browser (sluit het tabblad)",
+  "keptBy.browserCloseWindow": "Die combinatie wordt bewaard door de browser (sluit het venster)",
+  "keptBy.browserNewTab": "Die combinatie wordt bewaard door de browser (nieuw tabblad)",
+  "keptBy.browserNewWindow": "Die combinatie wordt bewaard door de browser (nieuw venster)",
+  "keptBy.browserPrivateWindow": "Die combinatie wordt bewaard door de browser (privé venster)",
+  "keptBy.browserQuit": "Die combinatie wordt bewaard door de browser (quit)",
+  "keptBy.browserReload": "Die combinatie wordt bewaard door de browser (herladen)",
+  "keptBy.browserReopenTab": "Die combinatie wordt bewaard door de browser (open een tabblad)",
+  "keptBy.copy": "Die combinatie wordt bewaard door Kopie",
+  "keptBy.cut": "Die combinatie wordt bewaard door Cut",
+  "keptBy.paste": "Die combinatie wordt bewaard door Paste",
+  "keptBy.systemCloseWindow": "Die combinatie wordt bewaard door het systeem (sluit het venster)",
+  "keptBy.systemSwitchApps": "Die combinatie wordt bewaard door het systeem (switch apps)",
+  "movesFocus": "{key} verplaatst de focus en sluit dialoogvensters, zodat het geen snelkoppeling kan zijn",
+  "needsModifier": "Gebruik Ctrl-, Alt- of Optie met de sleutel, of een functiesleutel (F1 tot F12), dus typen in cellen blijft werken",
+  "pressCombination": "Druk op een toetscombinatie"
+}

@@ -1,0 +1,9 @@
+{
+  "displayLanguage": "Taal tonen",
+  "displayLanguageHint": "De taal van de menu's, dialoogvensters en berichten. De inhoud van uw spreadsheets, bladnamen en functienamen blijven zoals ze zijn.",
+  "group": "Taal",
+  "matchBrowser": "De browser vergelijken ({language})",
+  "nextTime": "De nieuwe taal toont de volgende keer dat Spreadsheet wordt geopend.",
+  "pseudo": "Pseudo-lokalisatie (voor testen)",
+  "relaunching": "Taal wisselen..."
+}

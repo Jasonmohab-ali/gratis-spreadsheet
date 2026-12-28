@@ -1,0 +1,6 @@
+{
+  "lowToHigh": "Een bereik gaat van laag naar hoog, zoals 1-5, niet {part}.",
+  "notNumber": "\"{part}\"is▁geen▁nummer of▁een▁bereik▁als 1-5.",
+  "tooLarge": "Een van de waarden is te groot.",
+  "tooMany": "Een as neemt tot {max} waarden."
+}

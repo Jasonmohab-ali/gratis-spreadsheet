@@ -1,0 +1,9 @@
+{
+  "enterRange": "Voer▁een▁reeks▁cellen in,▁zoals =Blad1!$D$2:$D$10, of▁een▁getal",
+  "oneRowOrColumn": "De foutbedragen moeten één rij of één kolom zijn",
+  "typeCustom": "Aangepast (uit cellen)",
+  "typeFixed": "Vaste waarde",
+  "typePercentage": "Percentage",
+  "typeStdDev": "Standaardafwijking",
+  "typeStdErr": "Standaardfout"
+}

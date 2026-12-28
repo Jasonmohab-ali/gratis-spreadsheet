@@ -1,0 +1,23 @@
+{
+  "choosePlace": "Kies waar u de grafiek wilt plaatsen:",
+  "moveChartTitle": "Grafiek verplaatsen",
+  "newSheet": "Nieuw blad:",
+  "newSheetName": "Nieuwe bladnaam",
+  "objectIn": "Object in",
+  "objectInField": "Voorwerp in:",
+  "ownReferences": "Deze grafiek heeft zijn eigen referenties. Gebruik Selecteer Gegevens om ze te wijzigen",
+  "selectDataFirst": "Selecteer eerst de gegevens om te diagrammen",
+  "selectSameRows": "Selecteer bereiken over dezelfde rijen (of dezelfde kolommen) om ze samen in kaart te brengen",
+  "tooLarge": "Dat bereik is te groot om in kaart te brengen",
+  "undo.addElement": "Chartelement toevoegen",
+  "undo.changeColors": "Kleuren wijzigen",
+  "undo.changeType": "Type grafiek wijzigen",
+  "undo.chartStyle": "Grafiekstijl",
+  "undo.format": "Formaatdiagram",
+  "undo.insertChartSheet": "Schemablad invoegen",
+  "undo.moveChart": "Grafiek verplaatsen",
+  "undo.quickLayout": "Snelle layout",
+  "undo.resetStyle": "Terugzetten naar matchstijl",
+  "undo.size": "Groottetabel",
+  "undo.switchRowColumn": "▁Rij/kolom▁wisselen"
+}

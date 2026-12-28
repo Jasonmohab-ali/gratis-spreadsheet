@@ -1,0 +1,12 @@
+{
+  "clearUndo": "Filter wissen",
+  "copyToColumns": "Het copy-to-bereik moet kolommen van de lijst noemen, of één cel zijn",
+  "copyToSmall": "Het kopieerbereik is te klein voor de records die overeenkomen",
+  "criteriaTooShort": "Het criteriabereik heeft een headerrij en ten minste één rij voorwaarden nodig",
+  "listTooShort": "Het lijstbereik heeft een header-rij en minstens één record nodig",
+  "overlapsCriteria": "Het copy-to-bereik overlapt het criteriabereik. Kies een plaats erbuiten",
+  "overlapsList": "Het kopieerbereik overlapt het lijstbereik. Kies een plaats buiten de lijst",
+  "protected": "Het copy-to-bereik is beveiligd. Kies een andere plaats, of verwijder het eerst",
+  "undo": "Geavanceerd filter",
+  "unknownHeader": "De criteria kop \"{header}\" names no column of the list"
+}

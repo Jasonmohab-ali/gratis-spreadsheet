@@ -1,0 +1,16 @@
+{
+  "approval.always": "Vraag voor elke verandering",
+  "approval.destructive": "Vragen alvorens gegevens te vervangen of te verwijderen",
+  "approval.never": "Veranderen zonder te vragen",
+  "nothingToAdd": "Ik heb niets toe te voegen.",
+  "stepCut": "Het antwoord bereikte zijn lengtelimiet bij het schrijven van deze stap, dus het werd niet uitgevoerd.",
+  "stoppedAfter": "Ik stopte daarna. {count} Zeg \"doorgaan\" als je wilt dat ik doorga.",
+  "suggest.budget": "Bouw een maandelijks budget met inkomsten, uitgaven en totalen",
+  "suggest.chart": "Stel een grafiek voor voor deze gegevens",
+  "suggest.explainFormulas": "Leg uit hoe de formules op dit blad werken",
+  "suggest.loan": "Maak een lening calculator met een betalingsschema",
+  "suggest.summarize": "Samenvatting van deze gegevens",
+  "suggest.totalsRow": "Toevoegen van een rij met formules",
+  "suggest.tracker": "Maak een project tracker met eigenaren, vervaldata en status",
+  "suggest.trends": "Welke trends of uitschieters vallen op?"
+}

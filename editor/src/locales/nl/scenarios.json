@@ -1,0 +1,16 @@
+{
+  "enterCells": "Voer de veranderende cellen in, zoals B1:B3",
+  "enterName": "Geef een naam voor het scenario",
+  "nameTaken": "Een scenario met die naam bestaat al",
+  "nameTooLong": "Een scenarionaam kan tot 255 karakters zijn",
+  "noNewSheet": "De werkmap zou geen nieuw blad nemen",
+  "none": "Er zijn geen scenario's op dit blad",
+  "protected": "Dit scenario is beschermd: bescherm het vel om het te veranderen",
+  "tooManyCells": "Een scenario kan veranderen tot {max} cellen",
+  "undo.add": "Voeg scenario toe",
+  "undo.delete": "scenario verwijderen",
+  "undo.edit": "scenario bewerken",
+  "undo.merge": "Samenvoegen van scenario's",
+  "undo.show": "scenario tonen {name}",
+  "undo.summary": "Samenvatting van scenario's"
+}

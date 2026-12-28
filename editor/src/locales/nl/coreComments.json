@@ -1,0 +1,14 @@
+{
+  "assign": "Conversatie",
+  "delete": "Reactie verwijderen",
+  "deleteReply": "Antwoord schrappen",
+  "deleteThread": "Wis verwijderen",
+  "edit": "Commentaar bewerken",
+  "move": "Commentaar verplaatsen",
+  "new": "Nieuwe opmerking",
+  "paste": "Plakken",
+  "reopen": "Draad opnieuw openen",
+  "reply": "Beantwoord commentaar",
+  "resolve": "Conversatie oplossen",
+  "unassign": "Conversatie ongedaan maken"
+}

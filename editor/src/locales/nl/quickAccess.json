@@ -1,0 +1,23 @@
+{
+  "add": "Aan de werkbalk voor snelle toegang toevoegen",
+  "collapseRibbon": "Inklappen van de Ribbon",
+  "customize": "Sneltoegangswerkbalk aanpassen",
+  "customizeMore": "Sneltoetsen aanpassen...",
+  "customizeRibbon": "Pas het lint aan...",
+  "expandRibbon": "De ribbel uitvouwen",
+  "filter": "Filter",
+  "find": "Zoeken",
+  "insertChart": "Grafiek invoegen",
+  "moreCommands": "Meer opdrachten...",
+  "newSpreadsheet": "Nieuw spreadsheet",
+  "print": "Afdrukken",
+  "remove": "Verwijderen van de werkbalk voor snelle toegang",
+  "showAbove": "Boven het lint tonen",
+  "showBelow": "Onder het lint tonen",
+  "showLabels": "Opdrachtlabels tonen",
+  "sortAscending": "Oplopend sorteren",
+  "sortDescending": "Aflopend sorteren",
+  "spelling": "Spelling",
+  "toolbar": "Werkbalk voor snelle toegang",
+  "withShortcut": "{label} ({keys})"
+}

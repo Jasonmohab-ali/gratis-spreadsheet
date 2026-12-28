@@ -1,0 +1,8 @@
+{
+  "couldNotRead": "Het bestand kon niet gelezen worden",
+  "empty": "{name} is leeg.",
+  "file": "Bestand",
+  "notAnImage": "{name} ▁kon▁niet▁worden▁gelezen▁als▁een▁afbeelding.▁Probeer▁een PNG of JPEG.",
+  "pastedImage": "Geplakte afbeelding",
+  "tooManyPages": "{name} heeft ongeveer {pages} pagina's; de assistent leest hooguit {max}. Attach the pages you need as a shorter PDF."
+}

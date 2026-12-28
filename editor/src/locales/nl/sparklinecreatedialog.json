@@ -1,0 +1,15 @@
+{
+  "automatic": "Automatisch",
+  "chartType": "Grafiektype",
+  "create": "Aanmaken",
+  "dataColumn": "Gegevenskolom",
+  "dataRange": "Gegevensbereik",
+  "dataRow": "Gegevensrij",
+  "locationRange": "Bestemmingsbereik",
+  "note": "Kies één bestemmingscel voor elke gegevensrij of kolom. Celwaarden blijven op hun plaats. U kunt kleuren en assen wijzigen in formaat → Sparkline instellingen.",
+  "perRowOrColumn": "Eén sparkline per",
+  "title": "Sparklines aanmaken",
+  "typeColumn": "Kolom",
+  "typeLine": "Regel",
+  "typeWinLoss": "Win/verlies"
+}

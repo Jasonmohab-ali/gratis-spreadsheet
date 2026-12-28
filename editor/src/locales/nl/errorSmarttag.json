@@ -1,0 +1,20 @@
+{
+  "aria": "Fout: {title}",
+  "convertTo19": "XX▁omzetten▁naar 19XX",
+  "convertTo20": "XX▁omzetten▁naar 20XX",
+  "convertToNumber": "Omzetten naar nummer",
+  "copyFromAbove": "Formule van boven kopiëren",
+  "copyFromLeft": "Formule van links kopiëren",
+  "editInFormulaBar": "Bewerken in formulebalk",
+  "enable": "Achtergrondfoutcontrole inschakelen",
+  "ignore": "Fout negeren",
+  "lockCell": "Cel vergrendelen",
+  "options": "Fout bij het controleren van opties...",
+  "rules": "Fout bij het controleren van regels",
+  "showSteps": "Berekeningsstappen tonen...",
+  "title": "Fout bij controleren",
+  "undo.convertToNumber": "Omzetten naar nummer",
+  "undo.convertYear": "Jaar omzetten",
+  "undo.copyFromAbove": "Formule van boven kopiëren",
+  "undo.copyFromLeft": "Formule van links kopiëren"
+}

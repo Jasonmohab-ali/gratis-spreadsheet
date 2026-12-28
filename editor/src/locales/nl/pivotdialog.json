@@ -1,0 +1,22 @@
+{
+  "added": "Pivot-tabel toegevoegd aan {sheet}",
+  "agg.average": "Gemiddelde",
+  "agg.count": "Aantal",
+  "agg.max": "Max.",
+  "agg.min": "Min.",
+  "agg.sum": "Som",
+  "columns": "Kolommen",
+  "dataRange": "Gegevensbereik (eerste rij bevat de veldnamen)",
+  "errors.filterField": "Het filter moet een ander veld zijn dan de rijen en kolommen",
+  "errors.sameField": "Rijen en kolommen moeten verschillende velden zijn",
+  "filterBy": "Filteren op",
+  "insert": "Op een nieuw blad invoegen",
+  "rows": "Rijen",
+  "sameSheet": "De bron moet op dit blad staan",
+  "showing": "Resultaat",
+  "sourceRange": "Bronbereik",
+  "summarizeBy": "Samenvatting door",
+  "summary": "{shape, select, grid {{rows, plural, one {{rows} rij} other {{rows} rijen}} × {cols, plural, one {{cols} kolom} other {{cols} kolommen}}} other {{rows, plural, one {{rows} rij} other {{rows} rijen}}}}, {agg, select, sum {▁som} count {▁aantal} average {▁gemiddelde} max {max} other {min}} van {field}{filtered, select, yes {, gefilterd door {filterField} (een dropdown▁boven de▁tabel▁kiest de▁waarde)} other {}}. De▁tabel is▁geschreven▁naar▁een▁nieuw▁blad▁als▁formules die▁uw▁gegevens▁volgen.",
+  "title": "Pivottabel",
+  "values": "Waarden"
+}

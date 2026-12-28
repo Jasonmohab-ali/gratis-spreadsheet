@@ -1,0 +1,15 @@
+{
+  "cell": "Cel",
+  "cellLabel": "{sheet} {address}",
+  "enterTerm": "Een zoekterm invoeren",
+  "findResults": "Resultaten zoeken",
+  "formula": "Formule",
+  "matchingCells": "Bijpassende cellen",
+  "next": "Volgende",
+  "nextPage": "Volgende resultaten pagina",
+  "noMatches": "Geen overeenkomsten",
+  "previous": "Vorige",
+  "previousPage": "Vorige resultaten pagina",
+  "sheet": "Blad",
+  "summary": "{first}–{last} van {total} resultaten"
+}

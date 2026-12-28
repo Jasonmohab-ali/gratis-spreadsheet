@@ -1,0 +1,8 @@
+{
+  "cannotRunHere": "Scripts kunnen hier niet draaien",
+  "failed": "Het script is mislukt",
+  "runScript": "script uitvoeren",
+  "stopped": "Het script werd gestopt.",
+  "timedOut": "Het script liep voor meer dan {seconds} seconden en werd gestopt.",
+  "unreadable": "Het script kon niet gelezen worden"
+}

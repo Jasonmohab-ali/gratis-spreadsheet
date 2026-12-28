@@ -1,0 +1,19 @@
+{
+  "commentIndicators.hover": "Indicatoren, en de noot over zweven",
+  "commentIndicators.indicator": "Indicatoren alleen, opmerkingen en opmerkingen op klik",
+  "commentIndicators.none": "Geen indicatoren of pop-ups",
+  "draftDelay.fiveMinutes": "Na 5 minuten",
+  "draftDelay.fiveSeconds": "Na 5 seconden",
+  "draftDelay.minute": "Na een minuut",
+  "draftDelay.second": "Ongeveer een seconde na elke verandering",
+  "draftDelay.thirtySeconds": "Na 30 seconden",
+  "enterDirection.down": "Omlaag",
+  "enterDirection.left": "Links",
+  "enterDirection.right": "Rechts",
+  "enterDirection.up": "Omhoog",
+  "newCalcMode.automatic": "Automatisch",
+  "newCalcMode.manual": "Handmatig",
+  "newView.normal": "Standaard",
+  "newView.pageBreak": "Pagina-eindevoorbeeld",
+  "newView.pageLayout": "Pagina-indeling"
+}

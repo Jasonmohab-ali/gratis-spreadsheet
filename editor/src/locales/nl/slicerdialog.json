@@ -1,0 +1,12 @@
+{
+  "caption": "Titel",
+  "columns": "Kolommen",
+  "errors.columns": "Voer een heel aantal kolommen in van 1 tot 20.000.",
+  "errors.height": "Voer een itemhoogte van 0 pixels of meer in.",
+  "hideNoData": "Items verbergen zonder gegevens",
+  "itemHeight": "Itemhoogte (pixels)",
+  "lockPosition": "Positie vergrendelen",
+  "print": "Snijmachine afdrukken",
+  "showCaption": "Ondertiteling tonen",
+  "title": "Snijmachine bewerken"
+}
