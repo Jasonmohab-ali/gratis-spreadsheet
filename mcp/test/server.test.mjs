@@ -7,7 +7,7 @@ import { createSTDIOClient, disconnectSTDIOClient } from 'xmcp'
 
 const ext = 'xlsx'
 const voorbeeld = `Voorbeeld.${ext}`
-const lijst = 'bijwerken lezen lijst maken'.split(' ')
+const lijst = 'bijwerken lezen lijst maken van_csv'.split(' ')
 const basis = await mkdtemp(join(tmpdir(), 'kantoor-test-'))
 const root = join(basis, 'werkmap')
 const buiten = join(basis, `buiten.${ext}`)
@@ -170,4 +170,31 @@ test('berekent opnieuw, behoudt letterlijke tekst en wijzigt alleen de kopie', a
   ])
     await weigert('bijwerken', { bron, uitvoer: 'Onjuist.xlsx', cellen: wijziging })
   await weigert('lezen', { bestand: bron, blad: 'Bestaat niet' })
+})
+
+test('tekst omzetten met het native programma of dezelfde TypeScript-bron', async () => {
+  const bron = 'Naam;Bedrag\nBuurtmarkt;12,50\n"De ""Wijk""";3,75\n=2+2;0\n'
+  const bestand = `Buurtmarkt.${ext}`
+  const info = await doe('van_csv', { bron, bestand })
+  const bin = new URL(
+    `../scriptc/dist/kantoor-${ext}${process.platform === 'win32' ? '.exe' : ''}`,
+    import.meta.url,
+  )
+  const { existsSync } = await import('node:fs')
+  assert.equal(info.omzetter, existsSync(bin) ? 'scriptc' : 'TypeScript')
+  const { omzetten } = await import('../scriptc/omzetten.ts')
+  assert.deepEqual(await readFile(join(root, bestand)), Buffer.from(omzetten(bron)))
+  const tekst = JSON.stringify(await doe('lezen', { bestand }))
+  assert.match(tekst, /Buurtmarkt/)
+  assert.match(tekst, /12\.5/)
+  assert.match(tekst, /=2\+2/)
+  await weigert('van_csv', { bron, bestand })
+  await weigert('van_csv', { bron: 'Rij;Twee\nOnvolledig', bestand: 'Fout.xlsx' })
+  await assert.rejects(readFile(join(root, 'Fout.xlsx')), { code: 'ENOENT' })
+  const alleen = await start({ KANTOOR_MAP: root, KANTOOR_ALLEEN_LEZEN: '1' })
+  try {
+    await weigert('van_csv', { bron, bestand: 'Geen.xlsx' }, alleen)
+  } finally {
+    await disconnectSTDIOClient(alleen)
+  }
 })

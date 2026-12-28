@@ -1,0 +1,21 @@
+{
+  "name": "kantoor-xlsx",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node bouw.mjs",
+    "coverage": "scriptc coverage cli.ts --node-islands off --fail-on blockers",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.13",
+    "scriptc": "0.6.0",
+    "typescript": "5.9.3"
+  }
+}

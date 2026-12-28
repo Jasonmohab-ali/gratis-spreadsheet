@@ -30,7 +30,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               '@type': 'SoftwareApplication',
               name: app.title,
               url: site.href,
-              softwareVersion: '0.1.0',
+              softwareVersion: '0.2.0',
               downloadUrl:
                 'https://github.com/Jasonmohab-ali/' +
                 app.repo +

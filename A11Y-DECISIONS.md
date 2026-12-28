@@ -8,6 +8,10 @@ De eerste Tab op de startpagina bracht de focus naar de knop voor een nieuw best
 
 De automatische scan van de lege startpagina en de geopende editor met het meegeleverde voorbeeld leverde voor deze regels geen overtredingen op. De editormeting is een momentopname op 1510 × 940 CSS-pixels. De online editor kan omvangrijke werkbalken en een werkvlak met een vaste grootte tonen.
 
+## Bestanden omzetten in versie 0.2.0
+
+De startpagina is ook met beide uitklapbare instructies geopend onderzocht op 320, 375, 768 en 1280 CSS-pixels. Bij die controle vond axe-core geen overtredingen voor de hierboven genoemde regels en paste de pagina binnen de schermbreedte. De browsertest controleert de foutmelding voor ongeldige UTF-8 en een te groot bestand. Een geldig tekstbestand is offline geopend, als nieuw document bewaard en weer gedownload. De inhoud van de download kwam overeen met de uitvoer van de native omzetter.
+
 ## Nog handmatig te controleren
 
 Test de volledige bewerking met toetsenbord en schermlezer, ook in de Linux-app. Controleer focus bij dialoogvensters, schermvergroting tot 400%, hoog contrast, verminderde beweging en toetsenbordbediening op een klein scherm. Controleer of celnamen, selecties, waarden en formulefouten zonder zicht te volgen zijn. Verifieer ook de tabelstructuur in een geëxporteerd werkblad.

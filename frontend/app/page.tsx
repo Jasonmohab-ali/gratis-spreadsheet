@@ -18,6 +18,7 @@ import {
   FilePlus2,
 } from 'lucide-react'
 import { app } from './config.mjs'
+import { omzetten } from '../../mcp/scriptc/omzetten.ts'
 import { disk } from './disk.mjs'
 
 type Entry = {
@@ -150,8 +151,27 @@ export default function Library() {
       }
       if (/[/\\]/.test(file.name))
         throw Error('Kies een bestand zonder schuine strepen in de naam.')
+      const achtervoegsel = file.name
+        .slice(file.name.lastIndexOf('.'))
+        .toLowerCase()
+      if (['.csv', '.tsv'].includes(achtervoegsel)) {
+        if (file.size > 256 * 1024)
+          throw Error('Kies een tekstbestand van maximaal 256 KiB.')
+        const inhoud = await file.arrayBuffer()
+        let tekst: string
+        try {
+          tekst = new TextDecoder('utf-8', { fatal: true }).decode(inhoud)
+        } catch {
+          throw Error(
+            'De tekencodering is onbekend. Sla het bestand op als UTF-8 en probeer het opnieuw.',
+          )
+        }
+        const naam =
+          file.name.slice(0, -achtervoegsel.length).trim() || 'Naamloos'
+        file = new File([new Uint8Array(omzetten(tekst))], naam + '.' + app.ext)
+      }
       if (!file.name.toLowerCase().endsWith('.' + app.ext))
-        throw Error('Kies een bestand met de extensie .' + app.ext + '.')
+        throw Error('Kies een bestand van het type ' + format + ', CSV of TSV.')
       if (!file.size || file.size > 100 * 1024 * 1024)
         throw Error('Kies een niet-leeg bestand van maximaal 100 MB.')
       const header = new TextDecoder().decode(
@@ -271,15 +291,17 @@ export default function Library() {
               onClick={() => input.current?.click()}
             >
               <FolderOpen size={26} />
-              <b>{format} openen</b>
+              <b>{format} of CSV openen</b>
               <ArrowUpRight className="corner" />
             </button>
             <input
               type="file"
               hidden
               ref={input}
-              aria-label={'Kies een ' + format + '-bestand'}
-              accept={'.' + app.ext}
+              aria-label={
+                'Kies een bestand van het type ' + format + ', CSV of TSV'
+              }
+              accept={'.' + app.ext + ',.csv,.tsv'}
               onChange={(e) => {
                 const file = e.target.files?.[0]
                 if (file) void add(file)
@@ -364,6 +386,20 @@ export default function Library() {
             </ul>
           )}
         </section>
+        <details>
+          <summary>Hoe open ik een CSV- of TSV-bestand?</summary>
+          <p>
+            Kies <strong>{format} of CSV openen</strong> en selecteer een .csv-
+            of .tsv-bestand in UTF-8 van maximaal 256 KiB. Je origineel blijft
+            intact.
+          </p>
+          <p>
+            Gebruik de eerste rij voor kolomnamen. Scheid de velden met een
+            puntkomma, komma of tab. Gebruik een puntkomma als bedragen een
+            decimale komma hebben. Zet codes met voorloopnullen tussen dubbele
+            aanhalingstekens. Tekst die met = begint blijft tekst.
+          </p>
+        </details>
         <details>
           <summary>Hoe gebruik ik {app.title} offline?</summary>
           {native ? (

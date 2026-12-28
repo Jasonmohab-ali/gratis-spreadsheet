@@ -10,6 +10,10 @@ if [ "${1:-}" != "--reuse-web" ];then
  npm run build --prefix frontend
 fi
 test -f frontend/out/index.html
+omzetter=kantoor-xlsx
+npm ci --prefix mcp/scriptc --include=dev --ignore-scripts --include=optional
+npm run build --prefix mcp/scriptc
+npm test --prefix mcp/scriptc
 sdk=$(mktemp -d)
 trap 'rm -rf "$sdk"' EXIT
 cp -R "$NATIVE_SDK_PATH/src" "$sdk/"
@@ -27,10 +31,17 @@ strip --strip-debug "$base/$name"
 cp -r frontend/out "$base/frontend/"
 rm -rf "$base/frontend/out/offline-data"
 cp LICENSE LICENSE-NATIVE NOTICE.md "$base/"
+install -m 755 "mcp/scriptc/dist/$omzetter" "$stage/usr/bin/$omzetter"
+mkdir -p "$stage/usr/share/doc/$name"
+cp mcp/scriptc/dist/SCRIPTC-LICENTIES.txt "$stage/usr/share/doc/$name/"
 cp frontend/public/icon-512.png "$stage/usr/share/icons/hicolor/512x512/apps/$name.png"
 cat >"$stage/usr/bin/$name" <<SCRIPT
 #!/bin/sh
 set -eu
+if [ "\${1:-}" = --omzetten ]; then
+  shift
+  exec /usr/bin/$omzetter "\$@"
+fi
 cd /opt/$name
 unset NATIVE_SDK_FRONTEND_URL
 export XDG_DATA_HOME="\${XDG_DATA_HOME:-\$HOME/.local/share}/$name"
@@ -49,7 +60,7 @@ Categories=Office;
 DESKTOP
 cat >"$stage/DEBIAN/control" <<CONTROL
 Package: $name
-Version: 0.1.0
+Version: 0.2.0
 Architecture: $(dpkg --print-architecture)
 Maintainer: Jason Mohab-Ali <32332978+Jasonmohab-ali@users.noreply.github.com>
 Depends: libgtk-4-1, libwebkitgtk-6.0-4, libjavascriptcoregtk-6.0-1, libsoup-3.0-0
