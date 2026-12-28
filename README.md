@@ -12,7 +12,7 @@
 
 <a href="https://gratis-spreadsheet.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/images/voorbeeld.png"><img src="docs/images/demo.gif" width="820" alt="De maandbegroting openen, het bedrag voor boodschappen wijzigen en het bijgewerkte rekenblad bewaren."></picture></a>
 
-[Open de webapp](https://gratis-spreadsheet.vercel.app) &nbsp; [Linux downloaden](https://github.com/Jasonmohab-ali/gratis-spreadsheet/releases/latest/download/gratis-spreadsheet.deb) &nbsp; [Snelstart](#snelstart) &nbsp; [Zelf bouwen](#zelf-bouwen) &nbsp; [Veelgestelde vragen](#veelgestelde-vragen) &nbsp; [Stilstaand beeld](docs/images/voorbeeld.png)
+[Open de webapp](https://gratis-spreadsheet.vercel.app) &nbsp; [Linux downloaden](https://github.com/Jasonmohab-ali/gratis-spreadsheet/releases/latest/download/gratis-spreadsheet.deb) &nbsp; [Snelstart](#snelstart) &nbsp; [Lokale MCP-server](MCP.md) &nbsp; [Zelf bouwen](#zelf-bouwen) &nbsp; [Veelgestelde vragen](#veelgestelde-vragen) &nbsp; [Stilstaand beeld](docs/images/voorbeeld.png)
 
 </div>
 
@@ -50,6 +50,14 @@ flowchart LR
     C -->|Opnieuw openen| B
     C -->|Downloaden| D["Eigen XLSX-kopie"]
 ```
+
+## Lokale MCP-server met xmcp
+
+Maak XLSX-bestanden, lees een celbereik en werk bedragen of formules bij in een kopie. Je kiest zelf een werkmap. Bewerkingen leveren een nieuw bestand op. De server heeft geen toegang nodig tot de opslag van je browser.
+
+> Maak een begroting met huur en energie, bereken het totaal en lees de uitkomst uit B4 terug.
+
+[Installatie en voorbeelden](MCP.md) · [MCP-bronpakket](https://github.com/Jasonmohab-ali/gratis-spreadsheet/releases/download/mcp-v0.1.0/gratis-spreadsheet-mcp.tar.gz) · [xmcp](https://xmcp.dev/)
 
 ## Zelf bouwen
 

@@ -1,0 +1,14 @@
+{
+  "files": {
+    "includes": [
+      "**",
+      "!!dist",
+      "!!.xmcp",
+      "!!xmcp-env.d.ts",
+      "!!package-lock.json",
+      "!!node_modules"
+    ]
+  },
+  "formatter": { "indentStyle": "space", "lineWidth": 100 },
+  "javascript": { "formatter": { "quoteStyle": "single", "semicolons": "asNeeded" } }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "gratis-spreadsheet-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node bouw.mjs",
+    "start": "node start.mjs",
+    "test": "node --test test/*.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "format:check": "biome format ."
+  },
+  "dependencies": {
+    "@modelcontextprotocol/client": "2.6.0",
+    "@modelcontextprotocol/server": "2.6.0",
+    "fflate": "0.8.3",
+    "xmcp": "1.17.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.12",
+    "@types/node": "24.10.13",
+    "@xmcp-dev/compiler": "1.17.0",
+    "typescript": "5.9.3"
+  },
+  "license": "AGPL-3.0-only",
+  "description": "Gratis Spreadsheet met xmcp via lokale standaardinvoer en -uitvoer."
+}
